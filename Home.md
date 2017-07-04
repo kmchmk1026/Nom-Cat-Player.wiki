@@ -16,3 +16,5 @@ This project contains two java files. Both contains the same program but one has
 * y = y coordination of top margin of blocks
 * xl = x coordination of the left margin of the left block
 * xr = x coordination of the left margin of the right block
+
+** You may use the non-GUI version with adjusted coordinates for better performance.
